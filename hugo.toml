@@ -1,0 +1,21 @@
+title = "编程知识库"
+theme = "hugo-book"
+
+defaultContentLanguage = "zh"
+languageCode = "zh-cn"
+enableGitInfo = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  codeFences = true
+  style = 'manni'
+
+[params]
+  BookBreadcrumbs = true
+  BookPageLinks = true
+  BookSection = '/'
+
+  BookRepo = "https://github.com/qydocs/it/"
+  BookLastChangeLink = '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}'
