@@ -1,7 +1,7 @@
 +++
 title = "RAII"
 draft = false
-weight = 1
+weight = 10
 bookCollapseSection = false
 bookHidden = false
 +++
