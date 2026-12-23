@@ -6,8 +6,18 @@ bookCollapseSection = true
 bookHidden = false
 +++
 
-1.  RAII <br/>
-2.  错误与异常处理 <br/>
-3.  C++ 值类别 <br/>
-4.  return 模型 <br/>
+## 基础概念 {#基础概念}
+
+1.  Literal <br/>
+2.  Type <br/>
+3.  Value Category <br/>
+
+---
+
+
+## 语言设计 {#语言设计}
+
+1.  return 模型 <br/>
+2.  RAII <br/>
+3.  错误与异常处理 <br/>
 
