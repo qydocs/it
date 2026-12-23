@@ -1,5 +1,5 @@
 +++
-title = "C++ 值类别"
+title = "Value Category"
 draft = false
 weight = 3
 bookCollapseSection = false
